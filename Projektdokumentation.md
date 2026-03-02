@@ -1,0 +1,1 @@
+Dies ist die Hauptdokumentation vom Projekt. Keine Commit-Messages!
