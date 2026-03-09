@@ -31,3 +31,7 @@
 Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
 ### Sprint 1 Retrospektive
+- Frontend Projekt Setup -> Erfolgreich - "Hello World!" funktioniert
+- Backend Setup -> In Progress - soon successfull
+- Datenbank -> Erfolgreiches Setup - Docker Container
+- Review
