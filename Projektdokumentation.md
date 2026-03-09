@@ -14,13 +14,13 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 U1: **Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können:**
 - Account muss mit Email und Passwort erstellbar sein, wenn die Email noch nicht Genutzt wird.
 - Login muss mit Account möglich sein.
-- Nicht angemeldete Nutzer haben keinen Zugriff auf die Funktionen der Applikation.
+- Nicht angemeldete Nutzer haben keinen Zugriff auf die Funktionen der Applikation.  
 U3: **Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren:**
 - Das Nutzerprofil soll informationen wie Profilbild, Biografie und Interessen enthallten.
 - Nur angemeldete Nutzer sollen Profilbilder anderer sehen können.
 - Profilinformationen sollen vom Besitzer bearbeitet werden können.
 - Ein Nutzerprofil über eine Suche gesucht werden können.
-- Ein Nutzer sollte andere Nutzerprofile betrachten können.
+- Ein Nutzer sollte andere Nutzerprofile betrachten können.  
 U4: **Als Schüler:in möchte ich Beiträge mit Text und Bildern posten können, damit ich Informationen und Erlebnisse teilen kann:**
 - Nur angemeldete Nutzer können den Chat nutzen.
 - Nutzer sollen in einen Gobalen Chat Texte posten können
