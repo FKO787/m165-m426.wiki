@@ -1,3 +1,4 @@
+# Definition Projekt
 ## Alle User-Stories:
 - **U1:** Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 - **U2:** Als Schüler:in möchte das nur Angehörige meiner Schule einen Account erstellen können, damit Informationen intern bleiben.
@@ -25,7 +26,7 @@
 - Nutzer sollen in einen Gobalen Chat Bilder posten können
 - Andere Nutzer sollen Nachrichten von anderen Nutzern sehen können
 
-
+# Sprints
 ## Sprint/Release 1 Backlog:
 Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
