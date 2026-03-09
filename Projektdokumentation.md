@@ -11,17 +11,17 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 - Als Administrator:in möchte ich unangemessene Inhalte löschen oder sperren können, damit die Plattform sicher und respektvoll bleibt.
 
 ### Akzeptanzkriterien:
-**Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können:**
+1. **Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können:**
 - Account muss mit Email und Passwort erstellbar sein, wenn die Email noch nicht Genutzt wird.
 - Login muss mit Account möglich sein.
 - Nicht angemeldete Nutzer haben keinen Zugriff auf die Funktionen der Applikation.
-**Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren:**
+2. **Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren:**
 - Das Nutzerprofil soll informationen wie Profilbild, Biografie und Interessen enthallten.
 - Nur angemeldete Nutzer sollen Profilbilder anderer sehen können.
 - Profilinformationen sollen vom Besitzer bearbeitet werden können.
 - Ein Nutzerprofil über eine Suche gesucht werden können.
 - Ein Nutzer sollte andere Nutzerprofile betrachten können.
-**Als Schüler:in möchte ich Beiträge mit Text und Bildern posten können, damit ich Informationen und Erlebnisse teilen kann:**
+3. **Als Schüler:in möchte ich Beiträge mit Text und Bildern posten können, damit ich Informationen und Erlebnisse teilen kann:**
 - Nur angemeldete Nutzer können den Chat nutzen.
 - Nutzer sollen in einen Gobalen Chat Texte posten können
 - Nutzer sollen in einen Gobalen Chat Bilder posten können
