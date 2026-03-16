@@ -29,9 +29,14 @@ npm install
 Maven-Abhängigkeiten werden beim ersten Start automatisch heruntergeladen (Maven Wrapper im Repo enthalten). Optional vorab auflösen:
 ```bash
 cd backend
-./mvnw dependency:resolve       # Linux / macOS
-mvnw.cmd dependency:resolve     # Windows
+./mvnw dependency:resolve       # Linux / macOS / Git Bash
+mvnw.cmd dependency:resolve     # Windows CMD
 ```
+
+> ⚠️ **JDK 25 muss als `JAVA_HOME` gesetzt sein**, sonst schlägt der Build mit "release version 25 not supported" fehl.
+> Prüfen: `java -version` muss `25.x.x` ausgeben. Falls nicht, `JAVA_HOME` auf das Installationsverzeichnis von JDK 25 setzen:
+> - Windows (PowerShell): `[System.Environment]::SetEnvironmentVariable("JAVA_HOME", "C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot", "User")`
+> - Danach neues Terminal öffnen.
 
 ### 1.3 Datenbank starten
 
@@ -54,20 +59,21 @@ Je eine Komponente pro Terminal:
 
 ```bash
 # Backend (aus backend/)
-./mvnw spring-boot:run          # Linux / macOS
-mvnw.cmd spring-boot:run        # Windows
-# → http://localhost:8080
+./mvnw spring-boot:run          # Linux / macOS / Git Bash
+mvnw.cmd spring-boot:run        # Windows CMD
 
 # Frontend (aus frontend/)
 npm start
 # → http://localhost:4200
 ```
 
+> ⚠️ **Aktueller Stand Backend:** `spring-boot-starter-web` ist noch nicht in `pom.xml` eingetragen. Das bedeutet: Das Backend kompiliert, verbindet sich zur Datenbank und beendet sich sofort wieder — es gibt noch keinen HTTP-Server und keinen Port 8080. Das `# → http://localhost:8080` oben gilt erst, sobald der Web-Starter hinzugefügt ist. Getestet: Bau und DB-Verbindung funktionieren korrekt.
+
 ### 1.5 Kurzübersicht: Typischer Start
 
 ```
 1. docker compose up -d          (aus docker/postgres/)
-2. ./mvnw spring-boot:run        (aus backend/)
+2. ./mvnw spring-boot:run        (aus backend/)   ← beendet sich noch sofort (kein web starter)
 3. npm start                     (aus frontend/)
 4. Browser → http://localhost:4200
 ```
@@ -159,8 +165,9 @@ Spotless Maven Plugin mit Eclipse-Formatter-Konfiguration (`eclipse-formatter.xm
 
 | ID | Thema                                                              | Abhängigkeit                               |
 |----|--------------------------------------------------------------------|--------------------------------------------|
-| C1 | Minimale Node.js-Version explizit festlegen                        | —                                          |
-| C2 | Backend-Port explizit konfigurieren (`server.port`)                | Derzeit implizit 8080                      |
+| C1 | Node.js-Mindestversion in Requirements dokumentiert (≥ 20.x, getestet mit v20.19.5) | ✅ erledigt |
+| C2 | `spring-boot-starter-web` zu `pom.xml` hinzufügen (kein HTTP-Server ohne diesen) | **Blockiert** Backend-Entwicklung |
+| C2b | Backend-Port explizit konfigurieren (`server.port`) | Erst relevant nach C2 |
 | C3 | CORS-Konfiguration (Frontend 4200 ↔ Backend 8080)                  | Nötig sobald Frontend API-Calls macht      |
 | C4 | Auth-Konfiguration (JWT-Secret, OAuth-Client-ID/-Secret)           | Architekturentscheid Auth-Mechanismus      |
 | C5 | Umgebungsvariablen / `.env`-Support einführen                      | Nötig vor Deployment                       |
