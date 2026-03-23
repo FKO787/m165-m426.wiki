@@ -36,4 +36,10 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 - Frontend Projekt Setup -> Erfolgreich - "Hello World!" funktioniert
 - Backend Setup -> In Progress - soon successfull
 - Datenbank -> Erfolgreiches Setup - Docker Container
-- Review
+- Review -> "Sieht soweit gut aus"
+
+## Sprint/Release 2 Backlog:
+Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
+
+### Sprint 2 Retrospektive
+- 
