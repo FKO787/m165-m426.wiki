@@ -29,8 +29,7 @@ npm install
 Maven-Abhängigkeiten werden beim ersten Start automatisch heruntergeladen (Maven Wrapper im Repo enthalten). Optional vorab auflösen:
 ```bash
 cd backend
-./mvnw dependency:resolve       # Linux / macOS / Git Bash
-mvnw.cmd dependency:resolve     # Windows CMD
+./mvnw dependency:resolve
 ```
 
 > ⚠️ **JDK 25 muss als `JAVA_HOME` gesetzt sein**, sonst schlägt der Build mit "release version 25 not supported" fehl.
