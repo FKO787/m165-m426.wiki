@@ -42,4 +42,7 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
 ### Sprint 2 Retrospektive
-- 
+- Register Page - Grunddesign fertig
+  - API noch nicht angebunden
+- API nearly ready to merge - ein paar Anpassungen
+  - Table mit User fertig
