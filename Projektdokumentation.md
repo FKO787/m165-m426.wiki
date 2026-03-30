@@ -39,10 +39,16 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 - Review -> "Sieht soweit gut aus"
 
 ## Sprint/Release 2 Backlog:
-Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
-
+**U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 ### Sprint 2 Retrospektive
 - Register Page - Grunddesign fertig
   - API noch nicht angebunden
 - API nearly ready to merge - ein paar Anpassungen
   - Table mit User fertig
+
+
+## Sprint/Release 3 Backlog:
+**U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
+
+**U03**: Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren.
+
