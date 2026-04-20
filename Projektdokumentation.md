@@ -52,3 +52,22 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 
 **U03**: Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren.
 
+## Sprint/Release 3 - 20.04.2026 Scrum Weekly
+
+- Flavio
+  - Backend einrichten
+    - Java Version geändert (neu Java 21)
+    - Spring Version geändert (neu Spring)
+  - Loginpage implementiert
+    - PR offen, 1 Review fehlt noch
+- Noah
+  - JWT implementiert
+    - PR offen, Review ausstehend
+  - TODO:
+    - Letzter Backend Task für Sprint 3 "Global Chat" implementieren
+- Tobias
+  - Offen:
+    - Review von Loginpage PR
+- Esteban
+  - Loginpage PR von Flavio reviewed
+  - Im README OneLiner fürs Ausführen vom Projekt
