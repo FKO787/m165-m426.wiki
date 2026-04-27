@@ -71,3 +71,15 @@ Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Appl
 - Esteban
   - Loginpage PR von Flavio reviewed
   - Im README OneLiner fürs Ausführen vom Projekt
+  - 
+## Sprint/Release 3 - 27.04.2026 Scrum Weekly
+
+- Flavio
+  - Request an die API jetzt richtig
+  - PR open to review
+- Esteban
+  - Eslint Config erstellt
+- Noah
+  - In Progress: JWT Token in Frontend einbauen
+- Tobias
+  - 
