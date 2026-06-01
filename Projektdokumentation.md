@@ -1,36 +1,141 @@
 # Definition Projekt
+## Rollenverteilung
+
+### Product Owner
+
+- Noah
+- Verantwortlich für Backlog, Dokumentation und Priorisierung der Anforderungen
+
+### Scrum Master
+
+- Flavio
+- Verantwortlich für Organisation der Sprint-Meetings und Koordination im Team
+
+### Entwickler
+
+- Noah
+- Flavio
+- Tobias
+- Esteban
+
+Verantwortlich für Implementierung, Testing, Reviews und Wartung der Applikation.
+
+## Definition of Done
+
+Eine User Story oder ein Issue gilt als abgeschlossen, wenn alle folgenden Kriterien erfüllt sind:
+
+- Ein Reviewer des Frontends und ein Reviewer des Backends haben den Pull Request genehmigt
+- Alle Review-Kommentare wurden bearbeitet und geklärt
+- Sämtliche Tests werden erfolgreich ausgeführt
+- Es bestehen keine Lint-Errors
+- Die Anforderungen des zugehörigen Issues wurden gemäss den Reviewern vollständig umgesetzt
+- Der Projektleiter hat den Pull Request gemerged
+- Das zugehörige Issue wurde auf **Closed** gesetzt
+
+
 ## User-Stories
 ### U1 - Konto erstellen und bearbeiten
 **Beschreibung**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
+
 #### Akzeptanzkriterien
 - Account muss mit Email und Passwort erstellbar sein, wenn die Email noch nicht Genutzt wird.
 - Login muss mit Account möglich sein.
 - Nicht angemeldete Nutzer haben keinen Zugriff auf die Funktionen der Applikation.
+
 ### U2 - Account nur für Angehörige der Schule
-**Beschreibung**: Als Schüler:in möchte das nur Angehörige meiner Schule einen Account erstellen können, damit Informationen intern bleiben.
+**Beschreibung**: Als Schüler:in möchte ich, dass nur Angehörige meiner Schule einen Account erstellen können, damit Informationen intern bleiben.
+
 ### U3 - Profil erstellen und bearbeiten
 **Beschreibung**: Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren.
+
 #### Akzeptanzkriterien
-- Das Nutzerprofil soll informationen wie Profilbild, Biografie und Interessen enthallten.
+- Das Nutzerprofil soll Informationen wie Profilbild, Biografie und Interessen enthalten.
 - Nur angemeldete Nutzer sollen Profilbilder anderer sehen können.
 - Profilinformationen sollen vom Besitzer bearbeitet werden können.
 - Ein Nutzerprofil über eine Suche gesucht werden können.
 - Ein Nutzer sollte andere Nutzerprofile betrachten können.
+
 ### U4 - Beiträge posten
 **Beschreibung**: Als Schüler:in möchte ich Beiträge mit Text und Bildern posten können, damit ich Informationen und Erlebnisse teilen kann.
+
 #### Akzeptanzkriterien
 - Nur angemeldete Nutzer können den Chat nutzen.
-- Nutzer sollen in einen Gobalen Chat Texte posten können
-- Nutzer sollen in einen Gobalen Chat Bilder posten können
+- Nutzer sollen in einen globalen Chat Texte posten können
+- Nutzer sollen in einen globalen Chat Bilder posten können
 - Andere Nutzer sollen Nachrichten von anderen Nutzern sehen können
+
 ### U5 - Beiträge liken und kommentieren
 **Beschreibung**: Als Nutzer:in möchte ich Beiträge anderer liken und kommentieren können, damit ich mit Mitschüler:innen interagieren kann.
+
 ### U6 - Inhalte moderieren
 **Beschreibung**: Als Administrator:in möchte ich unangemessene Inhalte löschen oder sperren können, damit die Plattform sicher und respektvoll bleibt.
 
+
+# Sprint Reviews & Feedback
+
+Die Sprint Reviews wurden teamintern durchgeführt. Dabei testeten die Teammitglieder gegenseitig neue Funktionen und gaben Feedback zu Bedienbarkeit, Funktionalität und Benutzerfreundlichkeit. Relevante Punkte wurden ins Product Backlog übernommen.
+
+## Sprint 3 Review
+
+### Demonstrierte Funktionen
+
+- Login-System weiterentwickelt
+- JWT-Authentifizierung im Backend implementiert
+- API-Anbindung verbessert
+- Projektstruktur und Codequalität verbessert
+
+### Erhaltenes Feedback
+
+- Die technische Umsetzung ist nachvollziehbar aufgebaut
+- Die Benutzeroberfläche wirkt noch uneinheitlich
+- Frontend und Backend sollten stärker integriert werden
+- Die Navigation zwischen den Seiten könnte verbessert werden
+
+### Übernahme ins Product Backlog
+
+- Einheitliches Layout für Hauptseiten erstellen
+- Navigation-Bar implementieren
+- Frontend und Backend früher gemeinsam testen
+- JWT-Integration im Frontend abschliessen
+
+---
+
+## Sprint 4 Review
+
+### Demonstrierte Funktionen
+
+- Login-System weiter integriert
+- JWT-Authentifizierung im Frontend erweitert
+- Grundlage für den globalen Chat geschaffen
+- Layout der Hauptseiten verbessert
+
+### Erhaltenes Feedback
+
+- Die Login-Funktion ist nachvollziehbar aufgebaut
+- Die Benutzeroberfläche wirkt noch uneinheitlich
+- Die Navigation zwischen den Seiten könnte verbessert werden
+- Die Validierung und die Fehlermeldungen könnten verbessert werden
+
+### Übernahme ins Product Backlog
+
+- Einheitliches Layout für alle Hauptseiten erstellen
+- Navigation-Bar einführen
+- Verbesserung der Registrierseite hinsichtlich Benutzerfreundlichkeit
+  - Formularvalidierung verbessern
+  - Fehlermeldungen verbessern
+
+
+
+# Fortschrittsübersicht
+
+Die Velocity konnte aufgrund der kleinen Teamgrösse und des überschaubaren Projektumfangs nicht sinnvoll gemessen werden.
+
+Der Projektfortschritt wurde stattdessen über Sprint Backlogs, Pull Requests, Issues und Scrum Weeklys verfolgt.
+
+
 # Sprints
-## Sprint 1 Backlog:
-Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
+## Sprint 1 Backlog
+**U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
 ### Sprint 1 Retrospektive
 
@@ -57,9 +162,9 @@ Ein stabiles Grundsetup ist wichtiger als viele Features am Anfang.
 Das Austesten der Versionen und das Informieren über die Version im Vorhinein würde viel Zeit sparen, damit danach so wenig wie möglich noch geändert werden muss.
 
 **Verbesserungsmassnahme:**
-Änderungen am Setup dürfen nur nach Teamabsprache erfolgen.
-Neue Frameworks werden nur eingeführt, wenn ein konkreter Nutzen besteht.
-  Dabei informiert man sich vorher über diese Version, um noch mehr Anpassungen zu vermeiden.
+- Änderungen am Setup dürfen nur nach Teamabsprache erfolgen.
+- Neue Frameworks werden nur eingeführt, wenn ein konkreter Nutzen besteht.
+- Vor der Einführung neuer Frameworks informiert sich das Team über Kompatibilität und Auswirkungen.
 
 
 ##### Problem 2: Review/Abnahme oberflächlich
@@ -359,3 +464,63 @@ Regelmässige Integration verhindert spätere Probleme.
 - Mehrere Features waren von abgeschlossenen Pull Requests abhängig
 - Durch Abwesenheiten waren einzelne Aufgaben verzögert
 - Integration zwischen Frontend und Backend benötigte zusätzliche Abstimmung
+
+## Sprint 4 - 01.06.2026 Scrum Weekly
+
+### Sprint-Ziel
+
+- Globalen Chat fertigstellen
+- JWT-Authentifizierung abschliessen
+- Offene Pull Requests reviewen und mergen
+- Projektdokumentation vervollständigen
+- Release erstellen
+
+### Fortschritt
+
+#### Flavio
+
+**In Progress**
+
+- Backend Pull Request in Review
+- JSON Web Token Pull Request überprüft
+
+  - Wenige Kommentare offen
+- Layout Pull Request bereit zur Review
+
+**Todo**
+
+- Chatansicht bis 03.06.2026 fertigstellen
+- Release vorbereiten
+
+#### Tobias
+
+**In Progress**
+
+- Nutzeransicht weiterentwickeln
+
+**Todo**
+
+- Nutzeransicht bis zum Release abschliessen
+
+#### Noah
+
+**Done**
+
+- Projektdokumentation erweitert
+
+**In Progress**
+
+- JWT Pull Request verbessern
+- JWT Pull Request mergen
+
+#### Esteban
+
+**Abwesend**
+
+- Terminbedingt nicht anwesend
+
+### Probleme / Blocker
+
+- Mehrere Pull Requests befinden sich noch im Review-Prozess
+- Fertigstellung einzelner Features abhängig von offenen Reviews
+- Abwesenheit eines Teammitglieds reduziert die verfügbare Entwicklungskapazität
