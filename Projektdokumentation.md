@@ -524,3 +524,12 @@ Regelmässige Integration verhindert spätere Probleme.
 - Mehrere Pull Requests befinden sich noch im Review-Prozess
 - Fertigstellung einzelner Features abhängig von offenen Reviews
 - Abwesenheit eines Teammitglieds reduziert die verfügbare Entwicklungskapazität
+
+
+# Projektabschluss
+
+Nach Abschluss der Entwicklungsarbeiten wird ein finaler Pull Request vom Branch `main` auf den Release-Branch erstellt.
+
+Vor dem Merge werden nochmals alle offenen Pull Requests, Reviews und Tests überprüft. Anschliessend wird der finale Stand als Release veröffentlicht.
+
+Mit dem erfolgreichen Merge auf den Release-Branch gilt das Projekt als abgeschlossen. Die definierten Anforderungen für den Projektumfang wurden umgesetzt und die Projektarbeit beendet.
