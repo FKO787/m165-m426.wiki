@@ -34,7 +34,7 @@ Eine User Story oder ein Issue gilt als abgeschlossen, wenn alle folgenden Krite
 
 
 ## User-Stories
-### U1 - Konto erstellen und bearbeiten
+### U01 - Konto erstellen und bearbeiten
 **Beschreibung**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
 #### Akzeptanzkriterien
@@ -42,10 +42,10 @@ Eine User Story oder ein Issue gilt als abgeschlossen, wenn alle folgenden Krite
 - Login muss mit Account möglich sein.
 - Nicht angemeldete Nutzer haben keinen Zugriff auf die Funktionen der Applikation.
 
-### U2 - Account nur für Angehörige der Schule
+### U02 - Account nur für Angehörige der Schule
 **Beschreibung**: Als Schüler:in möchte ich, dass nur Angehörige meiner Schule einen Account erstellen können, damit Informationen intern bleiben.
 
-### U3 - Profil erstellen und bearbeiten
+### U03 - Profil erstellen und bearbeiten
 **Beschreibung**: Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren.
 
 #### Akzeptanzkriterien
@@ -55,7 +55,7 @@ Eine User Story oder ein Issue gilt als abgeschlossen, wenn alle folgenden Krite
 - Ein Nutzerprofil über eine Suche gesucht werden können.
 - Ein Nutzer sollte andere Nutzerprofile betrachten können.
 
-### U4 - Beiträge posten
+### U04 - Beiträge posten
 **Beschreibung**: Als Schüler:in möchte ich Beiträge mit Text und Bildern posten können, damit ich Informationen und Erlebnisse teilen kann.
 
 #### Akzeptanzkriterien
@@ -185,7 +185,7 @@ Vor dem Merge müssen mindestens zwei Teammitglieder den Code reviewen.
 Codequalität wird bei Reviews gezielt überprüft.
 
 
-## Sprint 2 Backlog:
+## Sprint 2 Backlog
 **U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 ### Sprint 2 Retrospektive
 
@@ -237,7 +237,7 @@ Klare Abschlusskriterien verbessern die Planung.
 - Technische Anforderungen werden früher überprüft.
 
 
-## Sprint 3 Backlog:
+## Sprint 3 Backlog
 **U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
 **U03**: Als Nutzer:in möchte ich mein Profil mit Profilbild, Biografie und Interessen erstellen und bearbeiten können, damit andere mehr über mich erfahren.
@@ -528,7 +528,7 @@ Regelmässige Integration verhindert spätere Probleme.
 
 # Projektabschluss
 
-Nach Abschluss der Entwicklungsarbeiten wird ein finaler Pull Request vom Branch `main` auf den Release-Branch erstellt.
+Nach Abschluss der Entwicklungsarbeiten wird ein finaler Pull Request vom Branch `main` auf den Branch `release/v1.0` erstellt.
 
 Vor dem Merge werden nochmals alle offenen Pull Requests, Reviews und Tests überprüft. Anschliessend wird der finale Stand als Release veröffentlicht.
 
