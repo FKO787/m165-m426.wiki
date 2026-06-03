@@ -1,5 +1,3 @@
-# Requirements (Technische Voraussetzungen)
-
 > **Status:** Provisorisch — Stand: Frühe Projektphase.
 
 Diese Seite listet die Software, die lokal installiert sein muss, bevor das Projekt aufgesetzt werden kann.
