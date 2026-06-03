@@ -30,9 +30,9 @@ cd backend
 ./mvnw dependency:resolve       # Git Bash / Linux / macOS
 ```
 
-> ⚠️ **`JAVA_HOME` muss auf JDK 25 zeigen** — `java -version` allein reicht nicht, da Maven `JAVA_HOME` verwendet, nicht den PATH.
-> Prüfen: `echo $JAVA_HOME` (Git Bash) / `$env:JAVA_HOME` (PowerShell) → muss `…jdk-25…` ausgeben.
-> Setzen (PowerShell, dauerhaft): `[System.Environment]::SetEnvironmentVariable("JAVA_HOME", "C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot", "User")` → danach neues Terminal öffnen.
+> ⚠️ **`JAVA_HOME` muss auf JDK 21 zeigen** — `java -version` allein reicht nicht, da Maven `JAVA_HOME` verwendet, nicht den PATH.
+> Prüfen: `echo $JAVA_HOME` (Git Bash) / `$env:JAVA_HOME` (PowerShell) → muss `…jdk-21…` ausgeben.
+> Setzen (PowerShell, dauerhaft): `[System.Environment]::SetEnvironmentVariable("JAVA_HOME", "C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot", "User")` → danach neues Terminal öffnen.
 
 ### 1.3 Datenbank starten
 
@@ -85,7 +85,7 @@ npm start
 | `spring.datasource.url`         | `jdbc:postgresql://localhost:5432/m165-m426_db` | DB muss laufen (Docker)                  |
 | `spring.datasource.username`    | `admin`                                         | —                                        |
 | `spring.datasource.password`    | `project@bztf`                                  | ⚠️ Nur für lokale Entwicklung            |
-| `spring.jpa.hibernate.ddl-auto` | `update`                                        | Schema wird beim Start auto-aktualisiert |
+| `spring.jpa.hibernate.ddl-auto` | `create`                                        | Schema wird bei jedem Start neu erstellt — alle Daten werden gelöscht und durch `DatabaseInitializer` neu befüllt |
 
 > ⚠️ **Achtung:** Die Zugangsdaten sind im Klartext in `application.properties`. Das ist für die lokale Entwicklung akzeptabel.
 > Für produktive Umgebungen müssen diese durch Umgebungsvariablen oder ein Secrets-Management ersetzt werden.
@@ -162,8 +162,8 @@ Spotless Maven Plugin mit Eclipse-Formatter-Konfiguration (`eclipse-formatter.xm
 
 | ID | Thema                                                              | Abhängigkeit                               |
 |----|--------------------------------------------------------------------|--------------------------------------------|
-| C3 | CORS-Konfiguration (Frontend 4200 ↔ Backend 8080)                  | Nötig sobald Frontend API-Calls macht      |
-| C4 | Auth-Konfiguration (JWT-Secret, OAuth-Client-ID/-Secret)           | Architekturentscheid Auth-Mechanismus      |
+| ~~C3~~ | ~~CORS-Konfiguration (Frontend 4200 ↔ Backend 8080)~~          | ✅ Erledigt — `@CrossOrigin` in `UserApi.java` gesetzt        |
+| C4 | Auth-Konfiguration (JWT-Secret, OAuth-Client-ID/-Secret)           | Session-basierte Auth implementiert; JWT-Branch in Arbeit |
 | C5 | Umgebungsvariablen / `.env`-Support einführen                      | Nötig vor Deployment                       |
 | C6 | NoSQL-Verbindungskonfiguration                                     | Falls M165 eine zweite Datenbank erfordert |
 | C7 | Produktiv-Konfiguration (DB-Credentials via Env-Vars, Prod-Profil) | Deployment-Ziel noch unklar                |
