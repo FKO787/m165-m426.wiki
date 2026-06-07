@@ -71,69 +71,11 @@ Eine User Story oder ein Issue gilt als abgeschlossen, wenn alle folgenden Krite
 **Beschreibung**: Als Administrator:in möchte ich unangemessene Inhalte löschen oder sperren können, damit die Plattform sicher und respektvoll bleibt.
 
 
-# Sprint Reviews & Feedback
-
-Die Sprint Reviews wurden teamintern durchgeführt. Dabei testeten die Teammitglieder gegenseitig neue Funktionen und gaben Feedback zu Bedienbarkeit, Funktionalität und Benutzerfreundlichkeit. Relevante Punkte wurden ins Product Backlog übernommen.
-
-## Sprint 3 Review
-
-### Demonstrierte Funktionen
-
-- Login-System weiterentwickelt
-- JWT-Authentifizierung im Backend implementiert
-- API-Anbindung verbessert
-- Projektstruktur und Codequalität verbessert
-
-### Erhaltenes Feedback
-
-- Die technische Umsetzung ist nachvollziehbar aufgebaut
-- Die Benutzeroberfläche wirkt noch uneinheitlich
-- Frontend und Backend sollten stärker integriert werden
-- Die Navigation zwischen den Seiten könnte verbessert werden
-
-### Übernahme ins Product Backlog
-
-- Einheitliches Layout für Hauptseiten erstellen
-- Navigation-Bar implementieren
-- Frontend und Backend früher gemeinsam testen
-- JWT-Integration im Frontend abschliessen
-
----
-
-## Sprint 4 Review
-
-### Demonstrierte Funktionen
-
-- Login-System weiter integriert
-- JWT-Authentifizierung im Frontend erweitert
-- Grundlage für den globalen Chat geschaffen
-- Layout der Hauptseiten verbessert
-
-### Erhaltenes Feedback
-
-- Die Login-Funktion ist nachvollziehbar aufgebaut
-- Die Benutzeroberfläche wirkt noch uneinheitlich
-- Die Navigation zwischen den Seiten könnte verbessert werden
-- Die Validierung und die Fehlermeldungen könnten verbessert werden
-
-### Übernahme ins Product Backlog
-
-- Einheitliches Layout für alle Hauptseiten erstellen
-- Navigation-Bar einführen
-- Verbesserung der Registrierseite hinsichtlich Benutzerfreundlichkeit
-  - Formularvalidierung verbessern
-  - Fehlermeldungen verbessern
-
-
-
-# Fortschrittsübersicht
-
-Die Velocity konnte aufgrund der kleinen Teamgrösse und des überschaubaren Projektumfangs nicht sinnvoll gemessen werden.
-
-Der Projektfortschritt wurde stattdessen über Sprint Backlogs, Pull Requests, Issues und Scrum Weeklys verfolgt.
-
-
 # Sprints
+
+## Anmerkung
+Sprint 1 und 2 beinhalten keine dokumentierten Weekly's. Diese wurden grundsätzlich immer durchgeführt jedoch vergessen zu dokumentieren. Abgesehen von wenigen Ausnahmen haben diese, wie ab Sprint 3 dokumenteirt, immer stattgefunden. Auch wurden einige Planings für kommende Sprints nicht korrekt durchgeführt da die definition vom Scrum System und Sprints nicht von allen verstanden wurde. Bei einer Wiederholung wäre die erste Handlung vor jeglicher Arbeit das klären aller unkarheiten über die anstehende Vorgehensweise.
+
 ## Sprint 1 Backlog
 **U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
@@ -236,7 +178,6 @@ Klare Abschlusskriterien verbessern die Planung.
 - Pull Requests werden kleiner gehalten.
 - Technische Anforderungen werden früher überprüft.
 
-
 ## Sprint 3 Backlog
 **U01**: Als Nutzer:in möchte ich ein Konto erstellen und bearbeiten können um die Applikation nutzen zu können.
 
@@ -315,6 +256,30 @@ Klare Abschlusskriterien verbessern die Planung.
 ### Probleme / Blocker
 - Frontend teilweise abhängig von offenen Pull Requests
 - Integration zwischen Frontend und Backend benötigt zusätzliche Abstimmung
+
+
+## Sprint 3 Review
+
+### Demonstrierte Funktionen
+
+- Login-System weiterentwickelt
+- JWT-Authentifizierung im Backend implementiert
+- API-Anbindung verbessert
+- Projektstruktur und Codequalität verbessert
+
+### Erhaltenes Feedback
+
+- Die technische Umsetzung ist nachvollziehbar aufgebaut
+- Die Benutzeroberfläche wirkt noch uneinheitlich
+- Frontend und Backend sollten stärker integriert werden
+- Die Navigation zwischen den Seiten könnte verbessert werden
+
+### Übernahme ins Product Backlog
+
+- Einheitliches Layout für Hauptseiten erstellen
+- Navigation-Bar implementieren
+- Frontend und Backend früher gemeinsam testen
+- JWT-Integration im Frontend abschliessen
 
 
 ### Sprint 3 Retrospektive
@@ -524,6 +489,38 @@ Regelmässige Integration verhindert spätere Probleme.
 - Mehrere Pull Requests befinden sich noch im Review-Prozess
 - Fertigstellung einzelner Features abhängig von offenen Reviews
 - Abwesenheit eines Teammitglieds reduziert die verfügbare Entwicklungskapazität
+
+## Sprint 4 Review
+
+### Demonstrierte Funktionen
+
+- Login-System weiter integriert
+- JWT-Authentifizierung im Frontend erweitert
+- Grundlage für den globalen Chat geschaffen
+- Layout der Hauptseiten verbessert
+
+### Erhaltenes Feedback
+
+- Die Login-Funktion ist nachvollziehbar aufgebaut
+- Die Benutzeroberfläche wirkt noch uneinheitlich
+- Die Navigation zwischen den Seiten könnte verbessert werden
+- Die Validierung und die Fehlermeldungen könnten verbessert werden
+
+### Übernahme ins Product Backlog
+
+- Einheitliches Layout für alle Hauptseiten erstellen
+- Navigation-Bar einführen
+- Verbesserung der Registrierseite hinsichtlich Benutzerfreundlichkeit
+  - Formularvalidierung verbessern
+  - Fehlermeldungen verbessern
+
+
+# Fortschrittsübersicht
+
+Die Velocity konnte aufgrund der kleinen Teamgrösse und des überschaubaren Projektumfangs nicht sinnvoll gemessen werden.
+
+Der Projektfortschritt wurde stattdessen über Sprint Backlogs, Pull Requests, Issues und Scrum Weeklys verfolgt.
+
 
 
 # Projektabschluss
